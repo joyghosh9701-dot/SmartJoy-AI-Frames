@@ -1,0 +1,6 @@
+{
+  "name": "SmartJoy AI Frames",
+  "description": "Premium AI SaaS platform for generating AI photo frames, digital twin posters, collages, memory templates, cinematic video templates, talking photos, and reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
